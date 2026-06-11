@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>成果展示｜基於數位孿生技術的智慧製造加工流程優化與應用人才培訓實務學程</title>
+<style>
+    :root{
+      --bg:#f6fbff; --bg2:#eef7ff; --card:#ffffff; --card2:#f2f8ff; --text:#1e3345;
+      --muted:#5f7284; --line:rgba(55,91,125,.16); --accent:#2f8fcf; --accent2:#61bfa8; --warm:#f4b83f;
+      --shadow:0 16px 45px rgba(47,104,150,.14); --radius:24px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",Arial,sans-serif;background:radial-gradient(circle at 12% 0%,rgba(120,190,235,.28),transparent 34%),radial-gradient(circle at 88% 6%,rgba(130,219,196,.22),transparent 30%),linear-gradient(180deg,var(--bg),#ffffff 58%,#f3f8fc);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(255,255,255,.82);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em}
+    .brand .logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#ffffff;font-weight:900}
+    .navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+    .navlinks a:hover{color:var(--accent)}
+    .hero{padding:96px 0 80px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+    .tag{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid rgba(101,214,255,.35);border-radius:999px;color:#246b92;background:rgba(47,143,207,.10);font-size:14px}
+    h1{font-size:clamp(34px,5vw,62px);line-height:1.08;margin:18px 0 18px;letter-spacing:-.04em}
+    .lead{font-size:clamp(17px,2vw,22px);color:#41576a;max-width:780px}
+    .hero-card{background:linear-gradient(180deg,#ffffff,#f3f9ff);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+    .hero-card img{width:100%;border-radius:18px;display:block;border:1px solid rgba(255,255,255,.16)}
+    .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+    .pill{padding:9px 12px;border-radius:999px;background:#ffffff;border:1px solid var(--line);color:#42596b;font-size:14px;box-shadow:0 8px 22px rgba(47,104,150,.08)}
+    .stats{display:grid;grid-template-columns:repeat(6,minmax(150px,170px));gap:18px;width:fit-content;max-width:100%;margin:40px auto 8px;justify-content:center;place-content:center}
+    .stat{background:linear-gradient(180deg,#ffffff,#eef8ff);border:1px solid var(--line);border-radius:20px;padding:18px;min-height:116px;box-shadow:0 12px 30px rgba(47,104,150,.10);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+    .stat b{display:block;font-size:34px;line-height:1;color:var(--accent)}
+    .stat span{display:block;color:var(--muted);font-size:14px;margin-top:9px}
+    section{padding:92px 0}
+    .section-head{display:flex;justify-content:space-between;gap:32px;align-items:end;margin-bottom:38px}
+    .section-head h2{font-size:clamp(26px,3vw,40px);line-height:1.15;margin:0}
+    .section-head p{color:var(--muted);max-width:620px;margin:0}
+    .section-note{position:relative;max-width:650px;margin:0;padding:22px 24px 22px 28px;border-radius:20px;background:linear-gradient(135deg,rgba(47,143,207,.10),rgba(97,191,168,.08));border:1px solid rgba(55,91,125,.13);box-shadow:0 12px 28px rgba(47,104,150,.08);color:#3f576b;line-height:1.9}
+    .section-note:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:999px;background:linear-gradient(180deg,var(--accent),var(--accent2))}
+    .section-note b{color:#246b92;font-weight:900}
+    .section-note .highlight{display:inline-flex;align-items:center;padding:2px 9px;margin:0 2px;border-radius:999px;background:#ffffff;color:#2f8fcf;font-weight:800;box-shadow:inset 0 0 0 1px rgba(47,143,207,.12)}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .card{background:linear-gradient(180deg,#ffffff,#f7fbff);border:1px solid var(--line);border-radius:var(--radius);padding:32px;box-shadow:0 12px 34px rgba(47,104,150,.10)}
+    .card h3{margin:0 0 10px;font-size:21px}
+    .card p,.card li{color:#43596b}
+    .course{position:relative;overflow:hidden}
+    .course:before{content:"";position:absolute;inset:0 0 auto auto;width:86px;height:86px;background:radial-gradient(circle,rgba(101,214,255,.28),transparent 65%);}
+    .num{width:38px;height:38px;border-radius:14px;background:rgba(101,214,255,.14);display:grid;place-items:center;color:var(--accent);font-weight:800;border:1px solid rgba(101,214,255,.3);margin-bottom:14px}
+    .partners{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+    .partner{padding:20px 14px;border-radius:18px;background:#6fb7d8;border:1px solid rgba(47,143,207,.18);text-align:center;color:#ffffff;font-weight:700;box-shadow:0 12px 28px rgba(47,104,150,.16);min-height:96px;display:grid;place-items:center}
+    .timeline{position:relative;margin-top:8px}
+    .timeline:before{content:"";position:absolute;left:18px;top:5px;bottom:5px;width:2px;background:linear-gradient(var(--accent),var(--accent2))}
+    .step{position:relative;padding-left:58px;margin:0 0 30px}
+    .step:before{content:"";position:absolute;left:7px;top:4px;width:24px;height:24px;border-radius:50%;background:#ffffff;border:4px solid var(--accent)}
+    .step h3{margin:0 0 4px}
+    .step p{margin:0;color:var(--muted)}
+    .image-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    figure{margin:0;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+    figure img{width:100%;border-radius:16px;display:block}
+    figcaption{font-size:14px;color:var(--muted);padding:10px 2px 2px}
+    .outcomes{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+    .bar{margin:22px 0}
+    .bar-row{display:flex;justify-content:space-between;color:#2f4658;font-size:14px;margin-bottom:7px}
+    .track{height:12px;border-radius:999px;background:#dfeef8;overflow:hidden}
+    .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));width:var(--w)}
+    .quote{font-size:22px;line-height:1.5;color:#263f52;border-left:4px solid var(--accent);padding-left:18px;margin:0}
+    footer{border-top:1px solid var(--line);padding:44px 0 54px;color:var(--muted);font-size:14px}
+    .cta{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#ffffff;font-weight:900;margin-top:20px}
+
+    .hero-card.hero-summary{position:relative;overflow:hidden;padding:40px 34px;background:radial-gradient(circle at 100% 0%,rgba(97,191,168,.16),transparent 34%),radial-gradient(circle at 0% 0%,rgba(47,143,207,.14),transparent 30%),linear-gradient(180deg,#ffffff 0%,#f5faff 100%);border:1px solid rgba(55,91,125,.14);box-shadow:0 22px 55px rgba(47,104,150,.14)}
+    .hero-summary:before{content:"";position:absolute;top:-40px;right:-30px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(97,191,168,.18),rgba(97,191,168,0));pointer-events:none}
+    .hero-summary:after{content:"";position:absolute;left:28px;top:0;width:72px;height:4px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+    .hero-summary h2{font-size:clamp(26px,3vw,42px);line-height:1.2;margin:14px 0 14px;color:#1f3b56;letter-spacing:-.02em;position:relative;z-index:1}
+    .hero-summary p{color:#536a7c;margin:0;line-height:1.9;font-size:16px;position:relative;z-index:1}
+    .summary-kicker{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:linear-gradient(135deg,rgba(47,143,207,.14),rgba(97,191,168,.10));color:#2f8fcf;font-weight:800;font-size:14px;box-shadow:inset 0 0 0 1px rgba(47,143,207,.08);position:relative;z-index:1}
+    .summary-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;position:relative;z-index:1}
+    .summary-item{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:linear-gradient(180deg,#ffffff,#f7fbff);border:1px solid rgba(55,91,125,.14);box-shadow:0 10px 24px rgba(47,104,150,.08)}
+    .summary-icon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(47,143,207,.16),rgba(97,191,168,.18));color:#2f6f9d;font-weight:900;flex:0 0 42px}
+    .summary-item b{display:block;color:#27445d;font-size:17px;line-height:1.2;margin-bottom:2px}
+    .summary-item small{display:block;color:#6a7d8d;font-size:12px;line-height:1.5}
+    .stats{justify-content:center;align-items:stretch;justify-items:center}
+    .stat b,.stat span{text-align:center;width:100%}
+    @media(max-width:960px){.hero-grid,.grid-2,.outcomes,.image-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(150px,170px));width:fit-content}.partners{grid-template-columns:repeat(3,1fr)}.section-head{display:block}.hero{padding:72px 0 64px}section{padding:72px 0}}
+    @media(max-width:620px){.wrap{width:min(100% - 24px,1180px)}.navlinks{display:none}.stats{grid-template-columns:repeat(2,minmax(130px,1fr));width:100%}.grid-3{grid-template-columns:1fr}.partners{grid-template-columns:repeat(2,1fr)}.hero{padding:56px 0 52px}.summary-list{grid-template-columns:1fr}.hero-card.hero-summary{padding:28px 20px}section{padding:58px 0}.card{padding:24px}.section-head{margin-bottom:28px}}
+  </style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<nav>
+<a class="brand" href="#top"><span class="logo">DT</span><span>智慧製造成果展示</span></a>
+<div class="navlinks">
+<a href="#about">學程亮點</a><a href="#courses">課程成果</a><a href="#partners">產業合作</a><a href="#outcomes">效益指標</a>
+</div>
+</nav>
+</div>
+</header>
+<main id="top">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="tag">114學年度｜智慧機械領域｜國立勤益科技大學機械工程系</span>
+<h1>基於數位孿生技術的智慧製造加工流程優化與應用人才培訓實務學程</h1>
+<p class="lead">整合智慧製造、精密加工、關鍵零組件量測與機械組裝設計，透過校內課程、業界師資、企業參訪與360小時工作崗位訓練，培育學生具備「畢業即就業、上班即上手」的產業實作能力。</p>
+<div class="meta"><span class="pill">執行期間：114/07/01－115/08/31</span><span class="pill">計畫主持人：林岳鋒</span><span class="pill">整合科系：機械、電機、資工、工管</span></div>
+<a class="cta" href="#outcomes">查看成果指標 →</a>
+</div>
+<div class="hero-card hero-summary">
+<div class="summary-kicker">成果展示重點</div>
+<h2>智慧製造 × 數位孿生 × 產業實作</h2>
+
+<div class="summary-list">
+<div class="summary-item"><span class="summary-icon">課</span><div><b>課程成果</b><small>實作訓練與成果展示</small></div></div>
+<div class="summary-item"><span class="summary-icon">企</span><div><b>企業實習</b><small>工作崗位訓練與參訪</small></div></div>
+<div class="summary-item"><span class="summary-icon">就</span><div><b>就業追蹤</b><small>就業率與穩定度分析</small></div></div>
+<div class="summary-item"><span class="summary-icon">能</span><div><b>能力培育</b><small>跨域整合與職能提升</small></div></div>
+</div>
+</div>
+</div>
+<div aria-label="重點數據" class="wrap stats">
+<div class="stat"><b>226</b><span>實務課程總時數</span></div>
+<div class="stat"><b>360</b><span>每人工作崗位訓練時數</span></div>
+<div class="stat"><b>15</b><span>預計參訓學生</span></div>
+<div class="stat"><b>6</b><span>產學合作企業</span></div>
+<div class="stat"><b>8</b><span>業界師資投入</span></div>
+<div class="stat"><b>7</b><span>乙級證照目標人數</span></div>
+</div>
+</section>
+<section id="about">
+<div class="wrap grid-2">
+<div class="card">
+<h2>學程定位</h2>
+<p class="quote">以數位孿生與AI智慧製造為核心，串接精密機械加工、量測、組立與產業實習，建立學生跨域整合與現場解題能力。</p>
+</div>
+<div class="card">
+<h2>培育職務</h2>
+<p>修習後可銜接機械工程師、製程工程師、研發設計工程師、機械設計工程師、品保工程師及製程管理人員等職務。</p>
+<p>核心能力包含精密加工、識圖與拆圖、CAD/CAE/FEM應用、量測判讀、資料蒐集分析、PC介面整合、GM碼/C語言基礎與問題解決能力。</p>
+</div>
+</div>
+</section>
+<section id="courses">
+<div class="wrap">
+<div class="section-head">
+<h2>四大課程成果主軸</h2>
+<p class="section-note">課程總計 <span class="highlight">226小時</span>，結合校內師資 <b>140小時</b> 與業界師資 <b>86小時</b>，並透過實作練習、PBL專題與企業案例導入，強化學生面對產線問題的應用能力。</p>
+</div>
+<div class="grid-4 grid-3">
+<div class="card course"><div class="num">01</div><h3>智慧製造加工技術開發與實務應用</h3><p>導入IoT、大數據、CPS、精實管理與感測器應用，讓學生理解智慧製造資料如何回饋製程決策。</p></div>
+<div class="card course"><div class="num">02</div><h3>工具機關鍵零組件精密加工實務</h3><p>聚焦CNC車、銑、磨等零組件加工程序，培養加工規劃、製程理解與精密製造能力。</p></div>
+<div class="card course"><div class="num">03</div><h3>精密加工關鍵零組件量測實務</h3><p>強化光學量測、幾何精度檢驗與測試報告判讀能力，使量測結果能回饋品質改善。</p></div>
+<div class="card course"><div class="num">04</div><h3>精密加工機械組裝架設及結構設計應用實務</h3><p>結合校內加工訓練與企業現場體驗，建立機械組立、結構設計與產線設備應用觀念。</p></div>
+<div class="card course"><div class="num">＋</div><h3>勞動法令課程</h3><p>由勞動部專家資料庫師資授課6小時，建立學生職場倫理、勞動權益與就業基本法令觀念。</p></div>
+<div class="card course"><div class="num">360</div><h3>工作崗位訓練</h3><p>每位學生至合作企業進行360小時訓練，包含連續五個工作天，強化職場適應與實務執行力。</p></div>
+</div>
+</div>
+</section>
+<section id="partners">
+<div class="wrap">
+<div class="section-head">
+<h2>產業合作與實習場域</h2>
+<p class="section-note">串聯 <span class="highlight">六家合作企業</span>，提供業界師資、實務設備、職場體驗環境與就業媒合，協助學生提早接軌大台中工具機與精密機械產業。</p>
+</div>
+<div class="partners">
+<div class="partner">台中精機廠</div><div class="partner">盈錫精密工業</div><div class="partner">旭東機械工業</div><div class="partner">大光長榮機械</div><div class="partner">玟揚精密工業</div><div class="partner">鼎鳴科技</div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap grid-2">
+<div class="card">
+<h2>執行流程</h2>
+<div class="timeline">
+<div class="step"><h3>產業需求盤點</h3><p>邀集區域產業人士座談，確認智慧製造與精密加工人才需求。</p></div>
+<div class="step"><h3>課程與職能設計</h3><p>依據SWOT與職能分析規劃實務課程、業師配置及工作崗位訓練。</p></div>
+<div class="step"><h3>實務教學與企業訓練</h3><p>推動四門實務課程、勞動法令課程、企業參訪與360小時訓練。</p></div>
+<div class="step"><h3>成果發表與就業追蹤</h3><p>辦理精密加工製造成果發表，並追蹤就業率、穩定度與關聯性。</p></div>
+</div>
+</div>
+<div class="card">
+<h2>學習輔導與品質管控</h2>
+<ul>
+<li>課堂點名與期中預警，掌握學習狀況。</li>
+<li>每門專業課程設置教學助理，提升學習支持。</li>
+<li>補救教學與個別輔導，降低學習落差。</li>
+<li>企業主管與主持人訪視，確保工作崗位訓練成效。</li>
+<li>教學評量、教師會議與經費控管，維持計畫品質。</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="outcomes">
+<div class="wrap outcomes">
+<div class="card">
+<h2>量化成果指標</h2>
+<div class="bar"><div class="bar-row"><span>畢業後3個月就業率</span><b>55%</b></div><div class="track"><div class="fill" style="--w:55%"></div></div></div>
+<div class="bar"><div class="bar-row"><span>畢業後6個月就業率</span><b>65%</b></div><div class="track"><div class="fill" style="--w:65%"></div></div></div>
+<div class="bar"><div class="bar-row"><span>畢業後9個月就業率</span><b>75%</b></div><div class="track"><div class="fill" style="--w:75%"></div></div></div>
+<div class="bar"><div class="bar-row"><span>就業穩定度</span><b>70%</b></div><div class="track"><div class="fill" style="--w:70%"></div></div></div>
+<div class="bar"><div class="bar-row"><span>就業關聯性</span><b>80%</b></div><div class="track"><div class="fill" style="--w:80%"></div></div></div>
+</div>
+<div class="card">
+<h2>非量化成果</h2>
+<ul>
+<li>培育學生自行設計與分析精密關鍵零組件之能力。</li>
+<li>導入產業資源，提升學生實務操作與問題解決能力。</li>
+<li>強化精密量測與加工品質判讀，符合產業現場需求。</li>
+<li>提升學生在學期間接軌產業的機會，縮短學用落差。</li>
+<li>協助合作企業培育未來新進員工，促進產學人才互動。</li>
+</ul>
+</div>
+</div>
+</section>
+
+</main>
+<footer>
+<div class="wrap">資料來源：114學年度「基於數位孿生技術的智慧製造加工流程優化與應用人才培訓實務學程」計畫書。建議上線前依實際執行成果更新學生作品、課程照片與就業數據。</div>
+</footer>
+<script>
+  const cards=document.querySelectorAll('.card,.stat,.partner,figure');
+  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'translateY(0)'}],{duration:550,easing:'ease-out',fill:'both'});io.unobserve(e.target)}}),{threshold:.12});
+  cards.forEach(c=>io.observe(c));
+</script>
+</body>
+</html>
